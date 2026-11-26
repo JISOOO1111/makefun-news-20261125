@@ -627,18 +627,18 @@ def build_html() -> str:
     background: #C9BEA8;
   }}
   .kicker {{
-    font-size: 11px;
+    font-size: 11.5px;
     font-weight: 800;
-    letter-spacing: 2.3px;
+    letter-spacing: 2.2px;
     color: #B91C1C;
     text-transform: uppercase;
   }}
   .title {{
     font-family: "Liberation Serif", "DejaVu Serif", Georgia, serif;
-    font-size: 46px;
+    font-size: 47px;
     font-weight: 700;
     line-height: 1.04;
-    letter-spacing: -0.6px;
+    letter-spacing: -0.45px;
     text-align: center;
     color: #131A26;
     margin: 1px 0 3px 0;
@@ -646,14 +646,14 @@ def build_html() -> str:
   .dateline {{
     background: #131A26;
     color: #FAF6EE;
-    height: 24px;
+    height: 25px;
     padding: 0 12px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    font-size: 10.5px;
+    font-size: 11px;
     font-weight: 700;
-    letter-spacing: 1.25px;
+    letter-spacing: 1.15px;
     text-transform: uppercase;
   }}
   .dateline-right {{
@@ -762,31 +762,31 @@ def build_html() -> str:
     color: #131A26;
   }}
   .card-hero .headline {{
-    font-size: 21px;
+    font-size: 22px;
     line-height: 1.16;
     letter-spacing: -0.25px;
-    margin-top: 8px;
+    margin-top: 9px;
   }}
   .card-std .headline {{
-    font-size: 16px;
-    line-height: 1.15;
+    font-size: 16.5px;
+    line-height: 1.16;
     letter-spacing: -0.2px;
-    margin-top: 7px;
+    margin-top: 8px;
   }}
 
   .subtext {{
-    color: #2D3B4E;
+    color: #243244;
     font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
   }}
   .card-hero .subtext {{
-    font-size: 13px;
-    line-height: 1.35;
-    margin-top: 6px;
+    font-size: 13.5px;
+    line-height: 1.36;
+    margin-top: 7px;
   }}
   .card-std .subtext {{
-    font-size: 11.6px;
-    line-height: 1.32;
-    margin-top: 5px;
+    font-size: 12.2px;
+    line-height: 1.34;
+    margin-top: 6px;
   }}
 
   /* FOOTER */
@@ -796,10 +796,10 @@ def build_html() -> str:
     display: flex;
     align-items: center;
     justify-content: space-between;
-    font-size: 10px;
+    font-size: 10.5px;
     font-weight: 700;
     letter-spacing: 1.05px;
-    color: #334155;
+    color: #1E293B;
     text-transform: uppercase;
   }}
 </style>
