@@ -1,0 +1,6 @@
+_work/
+*.html
+/out/
+*.tmp
+__pycache__/
+*.pyc
